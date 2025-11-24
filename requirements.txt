@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+pandas
+chromadb
+google-generativeai
+python-dotenv
+pydantic
+tenacity
+selenium
+webdriver-manager
